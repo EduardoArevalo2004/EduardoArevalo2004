@@ -2,7 +2,7 @@
 
 Estudiante de Estadística e Informática en la Universidad Nacional Agraria La Molina.
 Me interesa usar datos para resolver problemas de riesgo, negocio y agro en el Perú.
-**Busco prácticas preprofesionales en análisis de datos.**
+
 
 ## Proyectos
 
@@ -25,4 +25,4 @@ Estuve a cargo de la regresión funcional, en R.
 
 ## Contacto
 
-[LinkedIn](TU_ENLACE) · TU_CORREO
+
